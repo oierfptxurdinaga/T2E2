@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BabesTxurdi</title>
+        <link rel="stylesheet" href="CSS/estiloa.css">
+        <link rel="icon" href="images/Logo1.jpg">
+    </head>
+    <body>
+        <header>
+            <img src="images/Logo1fondo.png" width="150" alt="babestxurdi logo">
+            <nav>
+                <ul id="navi">
+                    <li><a href="index.html">HASIERA</a></li>
+                    <li><a href="gehigarriak.html">GEHIGARRIAK</a></li>
+                    <li><a href="zerbitzuak.html">ZERBITZUAK</a></li>
+                    <li><a href="iritziak.html">IRITZIAK </a></li>
+                    <li><a href="nortzuk_gara.html">NORTZUK GARA</a></li>
+                    <li><a href="herria.html">AUZOA</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <div class="iritziak">
+                    <h1>ZURE IRITZIA GARRANTZITZUA DA!</h1>
+                </div>
+                    <hr>
+                <div>
+                    <p>Gure helburua Txurdinagako auzoko segurtasuna hobetzea da,
+                    <br>eta zure iritzia lagungarria izango da gure zerbitzua hobetzeko. 
+                    <br>Eskerrik asko zure denboragatik.</p>
+                </div>
+            </section>
+            <div class="iritziak2">
+                    <h2>Zer iruditzen zaizu gure proiektua?</h2>
+                    <form action="iritzia.php">
+                        <label for="nombre">Izena Abisenak</label> 
+                        <input type="text" id="nombre" name="nombre" placeholder="Izen Abisenak" required>
+
+                        <label for="email">Helbide elektronikoa</label>
+                        <input type="email" id="email" name="email" placeholder="izena@gmail.com" required>
+
+                        <label for="edad">Adina</label>
+                        <input type="number" id="edad" name="Adina" min="18" max="99" required>
+
+                        <label for="Sexo">Sexua</label>
+                        <select id="Sexo" name="color-favorito">
+                            <option value="Hombre">Gizona</option>
+                            <option value="Mujer">Emakume</option>
+                            <option value="@">Nahiago dut ez esan</option>
+                        </select>
+
+                        <label for="comentarios">Iruzkinak</label> 
+                        <textarea id="comentarios" name="Iruzkinak"  rows="4" cols="50" placeholder="Idatzi zure iruzkina emen"></textarea>
+                        
+                        <label for="acuerdo">Baldintzak eta zehaztapenak onartzen ditut</label>
+                        <input type="checkbox" id="acuerdo" name="acuerdo" value="acepto" required>
+
+                        <div class="radio-group">
+                            <br><button  type="submit">Enviar</button> 
+                        </div>
+                    </form>
+            </div>
+            
+        </main>
+        <footer>
+            <div class="behera">
+                    <div class="behera_contenedor">
+                        <img src="images/Logo1fondo.png" width="120" alt="babestxurdi logo">
+                    </div>
+                    <div class="behera_contenedor">
+                        
+                        <p>Katalina Elizegi nº26, behea. 48004, Bilbao.</p>
+                        <p>Telefono 945655251/689512347</p>
+                        <p>babestxurdi@gmail.com</p>
+                       
+                    </div>
+                     <div class="behera_contenedor">
+                        
+                        <p>Instagram: @Babestxurdi</p>
+                        <p>X: @babestxurdi</p>
+                        <p>Tiktok: @BabesTxurdi</p>
+                        
+                    </div>
+            </div>
+        </footer>
+    </body>
+</html>

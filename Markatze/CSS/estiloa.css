@@ -1,0 +1,179 @@
+html {
+    font-family:DM Sans, sans-serif;
+}
+body {
+    text-align: center;
+    background: #000e29;
+    background: linear-gradient(0deg,#000e29 0%, #fcfcfc 80%);
+    background: -webkit-linear-gradient(0deg,#000e29 0%, #fcfcfc 80%);
+    background: -moz-linear-gradient(0deg,#000e29 0%, #fcfcfc 80%);
+    
+}
+header {
+    background-color: #000E29;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#navi {
+    list-style: none;
+    padding: 0;
+    margin: 0; 
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+nav{
+    background-color: #000E29;
+    padding: 10px;
+}
+nav a{
+    display: flex;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 20px;
+    font-size: larger;
+}
+#navi a:hover {
+    color: #20b05e80;
+}
+footer {
+    display: flex;
+    background-color: #000E29;
+    color: aliceblue;
+}
+#navi li {
+    display: inline-block;
+}
+
+#zerbi a {
+    color: #000E29;
+    text-decoration:none;
+}
+#dragoia{
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+}
+.azkena{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.behera{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.behera_contenedor {
+    width: 33%;
+    justify-content: space-around;
+}
+h1 {
+    margin-top: 40px;
+    color: #000E29;
+}
+.kontenedor-zerbitzu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.txarteltxo {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.605);
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.txarteltxo img {
+    border-radius: 4px;
+    object-fit: cover;
+}
+.txarteltxo p {
+    margin: 15px 0 0 0;
+    font-size: 0.95rem;
+    color: #333;
+}
+.auzoa{
+    display: block;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.auzoa p{
+    color: #201f1f;
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.nortzukgara {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.nortzukgara p {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.gehigarriak{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.gehigarriak p{
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.iritziak{
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 20px; 
+    margin-right: auto;
+}
+.iritziak p{
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.iritziak2 {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    color: #000000;
+    margin-top: 10px;
+}
+.iritziak2 input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
