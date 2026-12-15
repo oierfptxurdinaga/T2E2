@@ -1,1 +1,3 @@
-Admin;12345
+Admin;12345;A
+Gestorea;12345;G
+Erabiltzailea;12345;E

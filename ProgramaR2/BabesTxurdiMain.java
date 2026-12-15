@@ -1,7 +1,40 @@
 package erronka2;
 
+import java.util.Scanner;
+
 public class BabesTxurdiMain {
 	public static void main(String[] args) {
-	BabesTxurdiMetodoak.login();
-	}
+		Scanner sc = new Scanner(System.in);
+		boolean programaOn = true;
+		int aukera = 0;
+		do {
+			System.out.println("Saioa asi?");
+			System.out.println("1-Bai");
+			System.out.println("2-Ez");
+			aukera = sc.nextInt();
+		switch (aukera) {
+		case 1:
+			String rola = BabesTxurdiMetodoak.login();			
+			programaOn = true;
+			switch (rola.toUpperCase()) {
+			case "A":
+				BabesTxurdiMetodoak.menuAdmin();
+				break;
+			case "G":
+				BabesTxurdiMetodoak.menuGestorea();
+				break;
+			case "B":
+				BabesTxurdiMetodoak.menuBezeroa();
+				break;
+			}
+			break;
+		case 2:
+			System.out.println("Eskerrik asko programa erabiltzeagatik");
+			programaOn = false;
+			break;
+			default:
+				System.out.println("Aukera okerra, saiatu berriro");
+		}
+	} while(programaOn == true);
+}
 }
