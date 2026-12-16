@@ -6,12 +6,21 @@ public class BabesTxurdiMain {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		boolean programaOn = true;
-		int aukera = 0;
+		String katea = "";
+		int aukera;
+		BabesTxurdiMetodoak.erabiltzaileakKargatu();
 		do {
-			System.out.println("Saioa asi?");
-			System.out.println("1-Bai");
-			System.out.println("2-Ez");
-			aukera = sc.nextInt();
+			do {
+			    System.out.println("Saioa hasi?");
+			    System.out.println("1-Bai");
+			    System.out.println("2-Ez");
+			    katea = sc.nextLine().trim();
+
+			    if (!katea.equals("1") && !katea.equals("2")) {
+			        System.out.println("Aukera okerra. Sartu 1 edo 2.");
+			    }
+			} while (!katea.equals("1") && !katea.equals("2"));
+			aukera = Integer.parseInt(katea);
 		switch (aukera) {
 		case 1:
 			String rola = BabesTxurdiMetodoak.login();			

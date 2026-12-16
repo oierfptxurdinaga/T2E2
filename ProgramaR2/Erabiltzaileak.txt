@@ -1,3 +1,4 @@
-Admin;12345;A
-Gestorea;12345;G
-Erabiltzailea;12345;E
+Admin | 12345 | A
+iñigo | 12345 | A
+asdd | 12345 | A
+dasdas | dasdas | A

@@ -1,25 +1,13 @@
 package erronka2;
 
-import java.util.Date;
-
 public class Bezeroa extends Erabiltzailea{
 	
-	private String helbidea;
 	private boolean vip;
-	
-	public Bezeroa(String id, String izena, String abizena, String email, String erabiltzaileIzena, Date jaiotzedata,
-			String rola, String helbidea, boolean vip) {
-		super(id, izena, abizena, email, erabiltzaileIzena, jaiotzedata, rola);
-		this.helbidea = helbidea;
+
+	public Bezeroa(String id, String izena, String abizena, String email, String postaKodea, String helbidea,
+			String jaiotzedata, String erabiltzaileIzena, boolean vip) {
+		super(id, izena, abizena, email, postaKodea, helbidea, jaiotzedata, erabiltzaileIzena);
 		this.vip = vip;
-	}
-
-	public String getHelbidea() {
-		return helbidea;
-	}
-
-	public void setHelbidea(String helbidea) {
-		this.helbidea = helbidea;
 	}
 
 	public boolean isVip() {
@@ -32,6 +20,9 @@ public class Bezeroa extends Erabiltzailea{
 
 	@Override
 	public String toString() {
-		return "Bezeroa [helbidea=" + helbidea + ", vip=" + vip + "]";
+		return "Bezeroa [vip=" + vip + ", id=" + id + ", izena=" + izena + ", abizena=" + abizena + ", email=" + email
+				+ ", postaKodea=" + postaKodea + ", helbidea=" + helbidea + ", jaiotzedata=" + jaiotzedata
+				+ ", erabiltzaileIzena=" + erabiltzaileIzena + "]";
 	}
+
 }

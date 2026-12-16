@@ -1,6 +1,5 @@
 package erronka2;
 
-import java.util.Date;
 
 abstract class Erabiltzailea {
 	
@@ -8,20 +7,22 @@ abstract class Erabiltzailea {
 	protected String izena;
 	protected String abizena;
 	protected String email;
+	protected String postaKodea;
+	protected String helbidea;
+	protected String jaiotzedata;
 	protected String erabiltzaileIzena;
-	protected Date jaiotzedata;
-	protected String rola;
 	
-	public Erabiltzailea(String id, String izena, String abizena, String email, String erabiltzaileIzena,
-			Date jaiotzedata, String rola) {
+	public Erabiltzailea(String id, String izena, String abizena, String email, String postaKodea, String helbidea,
+			String jaiotzedata, String erabiltzaileIzena) {
 		super();
 		this.id = id;
 		this.izena = izena;
 		this.abizena = abizena;
 		this.email = email;
-		this.erabiltzaileIzena = erabiltzaileIzena;
+		this.postaKodea = postaKodea;
+		this.helbidea = helbidea;
 		this.jaiotzedata = jaiotzedata;
-		this.rola = rola;
+		this.erabiltzaileIzena = erabiltzaileIzena;
 	}
 
 	public String getId() {
@@ -56,6 +57,30 @@ abstract class Erabiltzailea {
 		this.email = email;
 	}
 
+	public String getPostaKodea() {
+		return postaKodea;
+	}
+
+	public void setPostaKodea(String postaKodea) {
+		this.postaKodea = postaKodea;
+	}
+
+	public String getHelbidea() {
+		return helbidea;
+	}
+
+	public void setHelbidea(String helbidea) {
+		this.helbidea = helbidea;
+	}
+
+	public String getJaiotzedata() {
+		return jaiotzedata;
+	}
+
+	public void setJaiotzedata(String jaiotzedata) {
+		this.jaiotzedata = jaiotzedata;
+	}
+
 	public String getErabiltzaileIzena() {
 		return erabiltzaileIzena;
 	}
@@ -64,27 +89,15 @@ abstract class Erabiltzailea {
 		this.erabiltzaileIzena = erabiltzaileIzena;
 	}
 
-	public Date getJaiotzedata() {
-		return jaiotzedata;
-	}
-
-	public void setJaiotzedata(Date jaiotzedata) {
-		this.jaiotzedata = jaiotzedata;
-	}
-
-	public String getRola() {
-		return rola;
-	}
-
-	public void setRola(String rola) {
-		this.rola = rola;
-	}
-
 	@Override
 	public String toString() {
 		return "Erabiltzailea [id=" + id + ", izena=" + izena + ", abizena=" + abizena + ", email=" + email
-				+ ", erabiltzaileIzena=" + erabiltzaileIzena + ", jaiotzedata=" + jaiotzedata + ", rola=" + rola + "]";
+				+ ", postaKodea=" + postaKodea + ", helbidea=" + helbidea + ", jaiotzedata=" + jaiotzedata
+				+ ", erabiltzaileIzena=" + erabiltzaileIzena + "]";
 	}
+	
+	
+
 }
 
 
