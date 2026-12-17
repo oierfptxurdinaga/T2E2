@@ -1,4 +1,0 @@
-Admin | 12345 | A
-iñigo | 12345 | A
-asdd | 12345 | A
-dasdas | dasdas | A
